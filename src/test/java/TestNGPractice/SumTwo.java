@@ -1,4 +1,5 @@
-public class SumNum {
+package TestNGPractice;
+public class SumTwo {
     public static void main(String[] args) {
 
         int a = 10;
