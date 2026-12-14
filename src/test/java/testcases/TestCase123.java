@@ -14,5 +14,6 @@ public void test() {
 	driver.manage().window().maximize();
 	driver.get("https://github.com/");
 	driver.quit();
+	System.out.println("we found one conflict by adding extra lines of code");
 }
 }
